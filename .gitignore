@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Environment variables and secrets
+.env
+*.key
+*.pem
+
+# Data and generated outputs
+data_raw/
+data_processed/
+labels/
+outputs/
+*.csv
+*.xlsx
+*.pth
+*.pt
+
+# Images and large local files
+*.jpg
+*.jpeg
+*.png
+*.zip
+*.tar
+*.gz
+
+# System files
+.DS_Store
+Thumbs.db
